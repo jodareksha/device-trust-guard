@@ -1,0 +1,8 @@
+{
+  "name": "mobile-zero-trust-binding",
+  "description": "Design, implement, audit, and test mobile device binding, transaction signing, replay protection, platform attestation, accessible authorization, and fraud controls.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Joda Reksa"
+  }
+}

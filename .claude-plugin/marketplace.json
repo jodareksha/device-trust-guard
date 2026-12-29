@@ -1,0 +1,14 @@
+{
+  "name": "mobile-zero-trust-binding",
+  "owner": {
+    "name": "Joda Reksa"
+  },
+  "description": "Mobile zero-trust device binding, transaction signing, and fraud controls",
+  "plugins": [
+    {
+      "name": "mobile-zero-trust-binding",
+      "source": "./",
+      "description": "Design, implement, audit, and test mobile device binding, transaction signing, replay protection, platform attestation, accessible authorization, and fraud controls."
+    }
+  ]
+}
