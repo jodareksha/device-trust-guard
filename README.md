@@ -24,11 +24,9 @@ An agent skill and structured reference for designing, implementing, auditing, a
 Requires Node.js 22.20+ (run inside your project folder, or add `-g` for all projects):
 
 ```bash
-npx skills add OWNER/mobile-zero-trust-binding -a claude-code -a antigravity --copy
-```
+# All supported AI agents (Claude Code, Antigravity, Codex, Cursor, etc.)
+npx skills add jodareksha/device-trust-guard -a '*' --copy
 
-## Quick Verification
-
-```bash
-node skills/mobile-zero-trust-binding/scripts/verify-fixture.mjs
+# Or target specific agents only
+npx skills add jodareksha/device-trust-guard -a claude-code -a antigravity -a codex --copy
 ```
